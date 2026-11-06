@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelisor Map Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <div class="brand">Kelisor <span>Map</span></div>
+    <label class="era">Era
+      <select id="era"><option value="all">All eras</option></select>
+    </label>
+    <div class="spacer"></div>
+    <button id="btn-undo" title="Undo (⌘Z)">Undo</button>
+    <button id="btn-redo" title="Redo (⇧⌘Z)">Redo</button>
+    <button id="btn-fit" title="Fit map (0)">Fit</button>
+    <button id="btn-png" title="Export the map as a PNG image">Export PNG</button>
+    <button id="btn-help" title="Shortcuts (?)">?</button>
+    <span id="save-state"></span>
+    <button id="btn-save" class="primary" title="Save to world/geography/map.json (⌘S)">Save</button>
+  </header>
+
+  <div id="options"></div>
+
+  <main>
+    <nav id="tools"></nav>
+    <div id="stage"><canvas id="map"></canvas><div id="flash"></div></div>
+    <aside id="panel">
+      <section>
+        <div class="section-head">
+          <h2 id="inspector-title">Map</h2>
+          <button id="btn-deselect" class="link" title="Back to map settings (Esc)">Map settings</button>
+        </div>
+        <div id="inspector"></div>
+      </section>
+      <section class="grow">
+        <div class="section-head"><h2>Features <span id="feature-count" class="count"></span></h2></div>
+        <input id="feature-filter" type="search" placeholder="Filter by name or type">
+        <ul id="feature-list"></ul>
+      </section>
+      <section>
+        <div class="section-head"><h2>Layers</h2></div>
+        <div id="layers"></div>
+      </section>
+    </aside>
+  </main>
+
+  <footer id="status">
+    <span id="pos"></span>
+    <span class="spacer"></span>
+    <span class="hint">Space+drag or right-drag to pan · pinch or ⌘-scroll to zoom</span>
+    <span id="zoom"></span>
+  </footer>
+
+  <div id="help" hidden>
+    <div class="dialog">
+      <h2>Map editor</h2>
+      <p>Paint the land with the terrain brush, then draw rivers, roads and regions, and place settlements and labels on top. Everything saves to <code>world/geography/map.json</code>, which the wiki will render.</p>
+      <div class="cols">
+        <dl>
+          <dt>V</dt><dd>Select / move</dd>
+          <dt>H</dt><dd>Pan</dd>
+          <dt>B</dt><dd>Terrain brush</dd>
+          <dt>R</dt><dd>River (draw source → mouth)</dd>
+          <dt>O</dt><dd>Road</dd>
+          <dt>G</dt><dd>Region</dd>
+          <dt>C</dt><dd>Settlement</dd>
+          <dt>T</dt><dd>Label</dd>
+          <dt>M</dt><dd>Measure</dd>
+        </dl>
+        <dl>
+          <dt>1–7</dt><dd>Terrain type (brush)</dd>
+          <dt>[ ]</dt><dd>Brush size</dd>
+          <dt>Enter</dt><dd>Finish line or region</dd>
+          <dt>Esc</dt><dd>Cancel / deselect</dd>
+          <dt>⌫</dt><dd>Delete selected, or last point while drawing</dd>
+          <dt>⌘Z</dt><dd>Undo (⇧⌘Z redo)</dd>
+          <dt>⌘S</dt><dd>Save</dd>
+          <dt>0</dt><dd>Fit map · + / − zoom</dd>
+          <dt>Space</dt><dd>Hold and drag to pan</dd>
+        </dl>
+      </div>
+      <p class="small">Names are checked against the Kashovinu and the lexicon as you type. The check is advisory: Akeni or English names may use other letters. New features start as <em>tentative</em>; mark them <em>canon</em> once decided.</p>
+      <button data-close class="primary">Close</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

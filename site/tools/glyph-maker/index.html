@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naedori Glyph Maker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <div class="brand">Kelisor <span>Glyphs</span></div>
+    <div class="seg" id="tools">
+      <button data-tool="draw" title="Draw strokes (D)">Draw <kbd>D</kbd></button>
+      <button data-tool="edit" title="Select and move points (V)">Edit <kbd>V</kbd></button>
+    </div>
+    <button id="btn-undo" title="Undo (⌘Z)">Undo</button>
+    <button id="btn-redo" title="Redo (⇧⌘Z)">Redo</button>
+    <button id="btn-clear" title="Erase every stroke in this slot">Clear slot</button>
+    <div class="spacer"></div>
+    <button id="btn-help" title="Shortcuts (?)">?</button>
+    <span id="save-state"></span>
+    <button id="btn-font" class="primary" title="Build the TTF into world/language/script/">Build TTF</button>
+  </header>
+
+  <main>
+    <nav id="slots"></nav>
+
+    <section id="center">
+      <div id="editor-head">
+        <div>
+          <h2 id="slot-title"></h2>
+          <div id="slot-sub" class="muted"></div>
+        </div>
+        <div class="spacer"></div>
+        <label id="ghost-pick" class="inline"></label>
+        <div id="slot-actions"></div>
+      </div>
+      <div id="stage"><svg id="canvas" viewBox="-12 -8 144 176"></svg></div>
+      <div id="hint" class="muted"></div>
+      <div id="uses"></div>
+    </section>
+
+    <aside id="panel">
+      <section>
+        <div class="section-head"><h2>Kashovinu</h2><span class="muted small">click to edit</span></div>
+        <div id="table"></div>
+      </section>
+      <section>
+        <div class="section-head"><h2>Pen</h2></div>
+        <div id="pen"></div>
+      </section>
+      <section>
+        <div class="section-head"><h2>Keyboard</h2><button id="btn-keys-reset" class="link">Reset</button></div>
+        <p class="muted small">Keys you type for each letter. Separate alternatives with spaces. Multi-key sequences (<code>kh</code>) work too. These become the font's character map, so with the font installed, the same keys type Naedori in any app.</p>
+        <div id="keymap"></div>
+        <div id="key-conflicts"></div>
+      </section>
+      <section>
+        <div class="section-head"><h2>Font</h2></div>
+        <div id="font"></div>
+      </section>
+    </aside>
+  </main>
+
+  <section id="typer">
+    <div class="typer-in">
+      <div class="section-head"><h2>Type</h2><span class="muted small">in romanization, using your keymap</span></div>
+      <textarea id="typed" spellcheck="false" autocomplete="off"></textarea>
+    </div>
+    <div class="typer-out">
+      <div class="section-head">
+        <div class="seg small" id="out-mode">
+          <button data-mode="live">Live preview</button>
+          <button data-mode="font" title="Render with the built TTF">Built font</button>
+        </div>
+        <label class="inline small">Size <input id="out-size" type="range" min="24" max="120" value="56"></label>
+      </div>
+      <div id="out"></div>
+    </div>
+  </section>
+
+  <div id="help" hidden>
+    <div class="card">
+      <h2>Glyph maker</h2>
+      <p>You draw the <b>parts</b>: four column signs, four row marks, vowel marks, a no-vowel mark, and standalone vowels. Every consonant is built from its column sign plus its row mark, so redrawing a part updates all four letters that use it. Any consonant can be given a custom form if it needs to break the pattern.</p>
+      <table>
+        <tr><td><kbd>D</kbd></td><td>Draw: click to add points, <kbd>Shift</kbd>-click for a sharp corner, click the first point to close a loop, click the last point again (or <kbd>Enter</kbd>/<kbd>Esc</kbd>) to finish. A single click then <kbd>Enter</kbd> makes a dot.</td></tr>
+        <tr><td><kbd>V</kbd></td><td>Edit: drag points or whole strokes · <kbd>Alt</kbd>-click a point to toggle corner/smooth · double-click a stroke to insert a point</td></tr>
+        <tr><td><kbd>⌫</kbd></td><td>Delete the selected point or stroke (while drawing: the last point)</td></tr>
+        <tr><td><kbd>C</kbd></td><td>Open/close the selected stroke</td></tr>
+        <tr><td><kbd>X</kbd></td><td>Toggle corner on the selected point</td></tr>
+        <tr><td><kbd>←↑→↓</kbd></td><td>Nudge selection by one grid step</td></tr>
+        <tr><td><kbd>J</kbd> <kbd>K</kbd></td><td>Next / previous slot</td></tr>
+        <tr><td><kbd>G</kbd></td><td>Toggle snapping to the grid</td></tr>
+        <tr><td><kbd>⌘Z</kbd> <kbd>⇧⌘Z</kbd></td><td>Undo / redo</td></tr>
+        <tr><td><kbd>⌘S</kbd></td><td>Save now (it also autosaves)</td></tr>
+      </table>
+      <p class="muted">The two guide lines mark the body of a letter: the top of the body and the baseline. Marks can sit above, below, or beside the body. Everything in the frame is part of the glyph.</p>
+      <button id="btn-help-close" class="primary">Close</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

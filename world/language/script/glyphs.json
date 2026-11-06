@@ -1,0 +1,60 @@
+{
+  "format": "kelisor-glyphs",
+  "version": 1,
+  "family": "Naedori",
+  "pen": {
+    "style": "mono",
+    "width": 7,
+    "angle": 30
+  },
+  "standalone": "carrier",
+  "slots": {
+    "col.akare": {
+      "strokes": [
+        {
+          "pts": [
+            [20, 90],
+            [55, 45],
+            [85, 85]
+          ]
+        }
+      ]
+    },
+    "col.osole": {
+      "strokes": []
+    },
+    "col.ipime": {
+      "strokes": []
+    },
+    "col.utune": {
+      "strokes": []
+    },
+    "row.strong": {
+      "strokes": []
+    }
+  },
+  "overrides": {},
+  "keymap": {
+    "a": ["a"],
+    "o": ["o"],
+    "i": ["i"],
+    "u": ["u"],
+    "e": ["e"],
+    "k": ["k"],
+    "s": ["s"],
+    "p": ["p"],
+    "t": ["t"],
+    "kh": ["kh"],
+    "sh": ["sh"],
+    "ph": ["ph"],
+    "th": ["th"],
+    "g": ["g"],
+    "z": ["z"],
+    "v": ["v"],
+    "dh": ["dh", "d"],
+    "r": ["r"],
+    "l": ["l"],
+    "m": ["m"],
+    "n": ["n"]
+  }
+}

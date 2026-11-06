@@ -1,0 +1,9 @@
+{
+  "name": "kelisor-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "map": "node tools/serve.mjs",
+    "glyphs": "node tools/glyph-server.mjs"
+  }
+}
