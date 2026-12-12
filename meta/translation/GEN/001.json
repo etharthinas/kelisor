@@ -1,0 +1,20 @@
+{
+  "book": "GEN",
+  "chapter": 1,
+  "verses": {
+    "1": {
+      "text": "va-ne Akare-zi phime i thune-ri-n zan-ar-is",
+      "gloss": "beginning-LOC Akare-NOM sky and earth-DEF-ACC make-PFV-3SG",
+      "free": "In the beginning Akare made the sky and the earth.",
+      "notes": "",
+      "status": "done",
+      "updated": "2026-11-10"
+    },
+    "2": {
+      "gloss": "land-DEF-NOM formless empty be-PST-3SG",
+      "status": "draft",
+      "updated": "2026-11-10",
+      "text": "thune-ri-Ø "
+    }
+  }
+}

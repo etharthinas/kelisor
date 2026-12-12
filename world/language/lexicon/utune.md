@@ -1,11 +1,15 @@
 ---
 form: Utune
-ipa: /utunɛ/
+ipa: /uˈtuːnɛ/
 type: name
 gloss: "Utune, god of earth"
 components: []
 attested_in: [culture/naedori-pantheon.md]
 status: canon
-updated: 2026-10-14
+updated: 2026-11-09
 ---
-Name of the earth god. Built from U + T + N + E.
+## Usage
+Name of the earth god.
+
+## Etymology
+Built from U + T + N + E.

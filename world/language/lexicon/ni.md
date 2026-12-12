@@ -2,10 +2,11 @@
 form: ni
 ipa: null
 type: root
-gloss: "light"
+gloss: "light (as opposed to heavy)"
 components: []
 attested_in: [characters/nikelis-essenir.md]
 status: canon
-updated: 2026-10-14
+updated: 2026-11-09
 ---
-Naedori. In [nikelis](nikelis.md) "iron", lit. "lightsilver". Undecided whether "light" means brightness or low weight.
+## Etymology
+Naedori.
