@@ -1,11 +1,15 @@
 ---
 form: Ipime
-ipa: /ipimɛ/
+ipa: /iˈpiːmɛ/
 type: name
 gloss: "Ipime, goddess of wind"
 components: []
 attested_in: [culture/naedori-pantheon.md]
 status: canon
-updated: 2026-10-14
+updated: 2026-11-09
 ---
-Name of the wind goddess. Built from I + P + M + E.
+## Usage
+Name of the wind goddess.
+
+## Etymology
+Built from I + P + M + E.

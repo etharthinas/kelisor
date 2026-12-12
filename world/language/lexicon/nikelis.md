@@ -1,11 +1,18 @@
 ---
 form: nikelis
-ipa: null
+ipa: /niˈkɛlis/
 type: word
 gloss: "iron; lit. lightsilver"
 components: [ni, kelis]
 attested_in: [characters/nikelis-essenir.md]
 status: canon
-updated: 2026-10-14
+updated: 2026-11-09
 ---
-Naedori. Also the personal name of [Nikelis Essenir](../../characters/nikelis-essenir.md). Formerly spelled *Nykelis* as a name; renamed 2026-10-14.
+## Usage
+Also the personal name of [Nikelis Essenir](../../characters/nikelis-essenir.md).
+
+## Etymology
+Naedori.
+
+## Spelling
+Formerly spelled *Nykelis* as a name; renamed 2026-10-14.

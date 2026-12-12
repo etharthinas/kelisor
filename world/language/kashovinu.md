@@ -15,7 +15,7 @@ The **Kashovinu** is the [Naedori](../culture/naedori.md) arrangement of their a
 | U | /u/ as in *rule* | Utune |
 | E | /ɛ/ as in *bed* | none: the neutral vowel |
 
-E is always pronounced: *Akare* is AH-ka-reh, *Osole* is OH-so-leh.
+E is always pronounced: *Akare* is a-KAH-reh, *Osole* is o-SOH-leh (the stressed vowel is long).
 
 ## Consonants
 Each **column** belongs to a god, and so does each **row**. Every consonant therefore carries two gods: its column's and its row's.

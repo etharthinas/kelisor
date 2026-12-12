@@ -1,11 +1,15 @@
 ---
 form: Osole
-ipa: /osolɛ/
+ipa: /oˈsoːlɛ/
 type: name
 gloss: "Osole, god of water"
 components: []
 attested_in: [culture/naedori-pantheon.md]
 status: canon
-updated: 2026-10-14
+updated: 2026-11-09
 ---
-Name of the water god. Built from O + S + L + E.
+## Usage
+Name of the water god.
+
+## Etymology
+Built from O + S + L + E.

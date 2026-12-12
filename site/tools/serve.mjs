@@ -8,6 +8,7 @@ import http from 'node:http';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readLexicon } from './lexicon.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(here, '../..');
@@ -32,18 +33,6 @@ function formatMap(data) {
   return JSON.stringify(data, null, 2)
     .replace(new RegExp(`\\[\\s*(${num}),\\s*(${num})\\s*\\]`, 'g'), '[$1, $2]')
     .replace(/\[\s*(?:"[^"\n]{0,40}",?\s*)+\]/g, (m) => JSON.stringify(JSON.parse(m)).replace(/","/g, '", "')) + '\n';
-}
-
-async function readLexicon() {
-  const out = [];
-  for (const file of await fs.readdir(LEXICON)) {
-    if (!file.endsWith('.md')) continue;
-    const text = await fs.readFile(path.join(LEXICON, file), 'utf8');
-    const get = (k) => text.match(new RegExp(`^${k}:\\s*(.+)$`, 'm'))?.[1].trim().replace(/^"(.*)"$/, '$1');
-    const form = get('form');
-    if (form) out.push({ form, gloss: get('gloss'), status: get('status'), file });
-  }
-  return out;
 }
 
 function send(res, status, body, type = 'text/plain; charset=utf-8') {
@@ -89,7 +78,7 @@ const server = http.createServer(async (req, res) => {
       return send(res, 405, 'Method not allowed');
     }
 
-    if (url.pathname === '/api/lexicon') return send(res, 200, JSON.stringify(await readLexicon()), MIME['.json']);
+    if (url.pathname === '/api/lexicon') return send(res, 200, JSON.stringify(await readLexicon(LEXICON)), MIME['.json']);
 
     if (req.method !== 'GET') return send(res, 405, 'Method not allowed');
     const rel = decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname);

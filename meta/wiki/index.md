@@ -15,11 +15,19 @@ Catalog of every page in `meta/wiki/` and `meta/sources/`. One line each: `- [Ti
 - [Glyph maker](decisions/glyph-maker.md) — authoring tool, glyphs.json, TTF build, keymap-as-cmap
 - [Nikelis rename](decisions/nikelis-rename.md) — Nykelis → Nikelis; *kelis* = silver
 - [Conquest settlement](decisions/conquest-settlement.md) — client Akeni lord in the west, Naedori over Akeni peasants in the east, free Akeni in the northern mountains
+- [Translation workbench](decisions/translation-workbench.md) — Bible translation tool: interlinear verses, grammar ledger in `world/language/grammar/`, live contradiction checks; ESV via capped cache, WEB fallback
+- [Gender](decisions/gender.md) — five elemental noun genders: fire, water, wind, earth (one per god) + neutral (E)
+- [Morphological type](decisions/morphological-type.md) — agglutinative core; fusion only where sound change causes it
+- [Gen 1:1 sound fit](decisions/gen-1-1-sound-fit.md) — -it → -is, codas r/s/l/n, softening (Ipime → phime), thune = earth, -ri female / -li male
 - [Map editor](decisions/map-editor.md) — local zero-dependency editor; painted terrain grid + vector features in `world/geography/map.json`
 
 ## Proposals
 - [Sweet-row softening](proposals/sweet-row-lenition.md) — the Sweet row as old /b d g/ softened, Greek-style; explains the missing voiced stops
 - [Romanization](proposals/romanization.md) — D for /ð/, G for /ɣ/; makes *Naedori* the strict spelling
+- [Phonotactics](proposals/phonotactics.md) — observed sound patterns in existing words + candidate rules (initial stress, (C)V(C), E as linking vowel)
+- [Genesis 1:1 draft](proposals/gen-1-1-draft.md) — Claude's draft translation, *thu Akare ni-or sa or vel*: new words, God = Akare?, SOV
+- [Replacing -zi](proposals/nominative-zi.md) — options for the honorific nominative: -ti, -ka, or honour on the verb
+- [Gen 1:2 gloss](proposals/gen-1-2-gloss.md): suggested gloss for Gen 1:2, and the choices it forces (NOM for ordinary nouns, tense vs aspect, the copula, plural).
 
 ## Sources (user's raw notes, unmodified)
 - [history-chat-2026-10-14c.md](../sources/history-chat-2026-10-14c.md) — *or* "land", *ni* "light", *nikelis* "iron"; west/east/mountains after the conquest

@@ -1,0 +1,4 @@
+.DS_Store
+site/tools/.cache/
+site/tools/.venv/
+site/tools/.esv-key

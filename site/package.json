@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "map": "node tools/serve.mjs",
-    "glyphs": "node tools/glyph-server.mjs"
+    "glyphs": "node tools/glyph-server.mjs",
+    "translate": "node tools/translate-server.mjs"
   }
 }
